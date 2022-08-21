@@ -31,4 +31,14 @@ Animal studies have shown hippurate increases with age during the early stages o
 
 ### Diet
 
-Benzoate, and subsequent hippurate, can be derived from a number of dietary metabolites including phenylalanine [[ref]](https://pubmed.ncbi.nlm.nih.gov/32394522/), quinate [[ref]](https://www.sciencedirect.com/science/article/pii/S2352364620300122?via%3Dihub), shikimate [[ref]](https://www.sciencedirect.com/science/article/pii/S2352364620300122?via%3Dihub)[[ref]](https://pubmed.ncbi.nlm.nih.gov/32657286/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/32545183/), and polyphenolic compounds such as chlorogenate and (+)-catechin.
+Benzoate, and subsequent hippurate, can be derived from a number of dietary metabolites including phenylalanine [[ref]](https://pubmed.ncbi.nlm.nih.gov/124572/), quinate [[ref]](https://pubmed.ncbi.nlm.nih.gov/18844285/), shikimate [[ref]](https://pubmed.ncbi.nlm.nih.gov/18844285/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/637841/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/13802680/), and polyphenolic compounds such as chlorogenate and (+)-catechin [[ref]](https://pubmed.ncbi.nlm.nih.gov/12771321/).
+
+Production of hippurate following ingestion of tea for example is the result of metabolism of catechins (and related polymers, e.g. theaflavins and thearubigens) [[ref]](https://pubmed.ncbi.nlm.nih.gov/9447270/). In addition, tea-derived phenolic compounds are poorly absorbed in the small intestine, and are available for metabolism by colonic microbiota [[ref]](https://pubmed.ncbi.nlm.nih.gov/11208940/), which cleave the catechin ring into valerolactones that can be further metabolised to phenylpropionates. Phenylpropionates are asborbed and metabolised in the liver via $\beta$-oxidation to produce benzoate, and subsequent glycine conjugation and excretion as hippurate [[ref]](https://pubmed.ncbi.nlm.nih.gov/5132890/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/9622854/).
+
+#### Obesity
+
+Hippurate has been identified as decreased, and a highly discriminatory metabolite, in urine samples from obese individuals [[ref]](https://pubmed.ncbi.nlm.nih.gov/20212498/). Decreased excretion has also been observed in Zucker (fa/fa) obese rats compared to lean (fa/-) control rats [[ref]](https://pubmed.ncbi.nlm.nih.gov/17190852/).
+
+### Microbiota
+
+Changes to hippurate levels are often attributed to gut microbial changes; germ-free animals do not produce hippurate, however after 2-3 weeks post-exposure to conventional environments, hippurate becomes a dominant aromatic metabolite. If the germ-free animals are maintained in a sterile environment, they are unable to excrete hippurate or related metabolites [[ref]](https://pubmed.ncbi.nlm.nih.gov/5483744/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/4504351/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/18854818/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/14615964/).
