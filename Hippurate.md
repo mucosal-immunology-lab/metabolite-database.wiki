@@ -5,7 +5,7 @@
 | HMDB ID | [HMDB0000714](https://hmdb.ca/metabolites/HMDB0000714) |
 | KEGG ID | [C01586](https://www.genome.jp/entry/C01586) |
 | IUPAC name | 2-(phenylformamido)acetic acid |
-| Structure | <img src="./assets/hippurate.svg" width=128px style="background-color:white"> |
+| Structure | <img src="./assets/hippurate/hippurate.svg" width=128px style="background-color:white"> |
 | SMILES | OC(=O)CNC(=O)C1=CC=CC=C1 |
 | Average molecular weight | 179.1727 |
 
@@ -18,7 +18,7 @@ Human diet contains benzoate in variable amounts. Sodium benzoate is a common pr
 It has been estimated that 83-100% of ingested benzoate is excreted as hippurate, and that this varies by species. The observed differences have been attributed to variations in glycine and glucuronic acid conjugation capacity of the liver and kidneys, and the rate of glycine mobilisation [(Bridges 1970)](https://pubmed.ncbi.nlm.nih.gov/4990586/).
 
 <div align="center">
-<img src="./assets/hippurate-formation.jpeg" width=600px>
+<img src="./assets/hippurate/hippurate-formation.jpeg" width=600px>
 
 [Lees HJ *et al.*, 2013](https://pubmed.ncbi.nlm.nih.gov/23342949/)
 </div>
