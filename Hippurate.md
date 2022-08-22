@@ -45,9 +45,9 @@ Changes to hippurate levels are often attributed to gut microbial changes; germ-
 
 ### Gastrointestinal disease
 
-Hippurate excretion has been found signficantly decreased in both ulcerative colitis and Crohn's disease [(Williams 2009)](https://pubmed.ncbi.nlm.nih.gov/19491857/)[(Schicho 2012)](https://pubmed.ncbi.nlm.nih.gov/22574726/). Detailed dietary records were used to minimise confounding effects of diet-derived sources of precursors for benzoate and hippurate; statistical analysis of the diet factors revealed no significant differences. Instead, pertubation of the gut microbiome may be responsible for different levels of hippurate excretion. This is supported by a study showing no underlying deficiency in the capacity for glycine conjugation of benzoate; differences in levels of excreted hippurate between Crohn's patients and healthy controls were absent at sampling 1 hour after an exogenous dose of benzoate [(Williams 2010)](https://pubmed.ncbi.nlm.nih.gov/20849615/).
+Hippurate excretion has been found signficantly decreased in urine from both ulcerative colitis and Crohn's disease [(Williams 2009)](https://pubmed.ncbi.nlm.nih.gov/19491857/)[(Schicho 2012)](https://pubmed.ncbi.nlm.nih.gov/22574726/). Detailed dietary records were used to minimise confounding effects of diet-derived sources of precursors for benzoate and hippurate; statistical analysis of the diet factors revealed no significant differences. Instead, pertubation of the gut microbiome may be responsible for different levels of hippurate excretion. This is supported by a study showing no underlying deficiency in the capacity for glycine conjugation of benzoate; differences in levels of excreted hippurate between Crohn's patients and healthy controls were absent at sampling 1 hour after an exogenous dose of benzoate [(Williams 2010)](https://pubmed.ncbi.nlm.nih.gov/20849615/).
 
-Interestingly, in ulcerative colitis and Crohn's patients, p-cresol sulfate levels decreased alongside hippurate, while formate levels were increased [(Manichanh 2006)](https://pubmed.ncbi.nlm.nih.gov/16188921/).
+Interestingly, in ulcerative colitis and Crohn's patients, urinary p-cresol sulfate levels decreased alongside hippurate, while formate levels were increased [(Manichanh 2006)](https://pubmed.ncbi.nlm.nih.gov/16188921/).
 
 ### Diabetes
 
