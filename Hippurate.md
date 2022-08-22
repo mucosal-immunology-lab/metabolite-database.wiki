@@ -37,8 +37,16 @@ Production of hippurate following ingestion of tea for example is the result of 
 
 #### Obesity
 
-Hippurate has been identified as decreased, and a highly discriminatory metabolite, in urine samples from obese individuals [[ref]](https://pubmed.ncbi.nlm.nih.gov/20212498/). Decreased excretion has also been observed in Zucker (fa/fa) obese rats compared to lean (fa/-) control rats [[ref]](https://pubmed.ncbi.nlm.nih.gov/17190852/).
+Hippurate has been identified as decreased, and a highly discriminatory metabolite, in urine samples from obese individuals [[ref]](https://pubmed.ncbi.nlm.nih.gov/20212498/). Decreased excretion has also been observed in Zucker (fa/fa) obese rats compared to lean (fa/-) control rats [[ref]](https://pubmed.ncbi.nlm.nih.gov/17190852/). These rats also exhibited lower Bifidobacteria counts [[ref]](https://pubmed.ncbi.nlm.nih.gov/19275195/).
 
 ### Microbiota
 
 Changes to hippurate levels are often attributed to gut microbial changes; germ-free animals do not produce hippurate, however after 2-3 weeks post-exposure to conventional environments, hippurate becomes a dominant aromatic metabolite. If the germ-free animals are maintained in a sterile environment, they are unable to excrete hippurate or related metabolites [[ref]](https://pubmed.ncbi.nlm.nih.gov/5483744/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/4504351/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/18854818/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/14615964/).
+
+### Gastrointestinal disease
+
+Hippurate excretion has been found signficantly decreased in both ulcerative colitis and Crohn's disease [[ref]](https://pubmed.ncbi.nlm.nih.gov/19491857/)[[ref]](https://pubmed.ncbi.nlm.nih.gov/22574726/). Detailed dietary records were used to minimise confounding effects of diet-derived sources of precursors for benzoate and hippurate; statistical analysis of the diet factors revealed no significant differences. Instead, pertubation of the gut microbiome may be responsible for different levels of hippurate excretion. This is supported by a study showing no underlying deficiency in the capacity for glycine conjugation of benzoate; differences in levels of excreted hippurate between Crohn's patients and healthy controls were absent at sampling 1 hour after an exogenous dose of benzoate [[ref]](https://pubmed.ncbi.nlm.nih.gov/20849615/).
+
+### Diabetes
+
+Comparisons of age- and sex-matched children and adolescents have revealed significantly elevated hippurate secretion in individuals with type 1 diabetes [[ref]](https://pubmed.ncbi.nlm.nih.gov/11901070/). One theory is that the glomerular filtration rate is increased (a characteristic of type 1 diabetes)[[ref]](https://pubmed.ncbi.nlm.nih.gov/14656757/), or that there are other differences in renal function. Increased availability of hepatic acetyl-CoA in diabetic individuals, and thus an increased capacity for glycine conjugation of benzoate is another suggestion.
