@@ -27,7 +27,9 @@ IPA accumulates in host serum and its levels are highly variable between individ
 
 ### Intestinal barrier function
 
-IPA can increase intestinal barrier function by direct binding of the pregnane X receptor (PXR)[(Venkatesh 2014)](https://pubmed.ncbi.nlm.nih.gov/25065623/). IPA, either from live *C. sporogenes* or from nasal administration, improved barrier function and reduced the leaky gut phenotype observed in PXR-deficient mice. IPA downregulated enterocyte-mediated inflammatory TNF-&alpha; while upregulating junctional protein-coding mRNAs. PXR-deficient mice also showed increased epithelial Toll-like receptor 4 (TLR4) expression, which was found to be crucial for the observed epithelial barrier dysfunction.
+IPA can increase intestinal barrier function by direct binding of the pregnane X receptor (PXR)[(Venkatesh 2014)](https://pubmed.ncbi.nlm.nih.gov/25065623/). IPA, either from live *C. sporogenes* or from nasal administration, improved barrier function and reduced the leaky gut phenotype observed in PXR-deficient mice. IPA downregulated enterocyte-mediated inflammatory TNF-&alpha; while upregulating junctional protein-coding mRNAs. PXR-deficient mice also showed increased epithelial Toll-like receptor 4 (TLR4) expression, which was found to be crucial for the observed epithelial barrier dysfunction. 
+
+Mice seeded with *C. sporogenes* *fldC*-deficient mutants incapable of producing IPA exhibited increased frequencies of circulating myeloid cells, including neutrophils and classical (Ly6C+) monocytes, as well as increased effector/memory CD4+ and CD8+ T cells [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/). In addition, circulating *C. sporogenes*-specific IgG was significantly elevated when seeding with the mutant strain.
 
 ### Alzheimer's disease
 
@@ -55,9 +57,9 @@ An additional positive of IPA is that unlike similar indole-derived antioxidants
 
 ### *Clostridia*
 
-*Clostridium sporogenes* and *Clostridium botulinum* have been shown to produce IPA from tryptophan [(Elsden 1976)](https://pubmed.ncbi.nlm.nih.gov/1275638/)[(Wikoff 2009)](https://pubmed.ncbi.nlm.nih.gov/19234110/). These species also possess the capability for metabolism of related propionate derivatives from phenylalanine (phenylpropionate(PPA)) and tyrosine (4-hydroxyphenylpropionate (4-OH-PPA)) [(Elsden 1976)](https://pubmed.ncbi.nlm.nih.gov/1275638/).
+*Clostridium sporogenes* and *Clostridium botulinum* have been shown to produce IPA from tryptophan [(Elsden 1976)](https://pubmed.ncbi.nlm.nih.gov/1275638/)[(Wikoff 2009)](https://pubmed.ncbi.nlm.nih.gov/19234110/). These species also possess the capability for metabolism of related propionate derivatives from phenylalanine (phenylpropionate(PPA)) and tyrosine (4-hydroxyphenylpropionate (4-OH-PPA)) [(Elsden 1976)](https://pubmed.ncbi.nlm.nih.gov/1275638/). *Clostridioides difficile* does not produce IPA.
 
-This capability is reportedly the result of a shared aromatic amino acid reductive pathway involving the phenyllactate dehydratase gene cluster; disruption of the *fldC* subunit conferred a growth defect (in minimal media with 10 essential amino acids; growth defect recovered with glucose supplementation) and the inability to produce IPA, PPA, or 4-OH-PPA [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/). 
+This capability is reportedly the result of a shared aromatic amino acid reductive pathway involving the phenyllactate dehydratase gene cluster; disruption of the *fldC* subunit conferred a growth defect (in minimal media with 10 essential amino acids; growth defect recovered with glucose supplementation) and the inability to produce IPA, PPA, or 4-OH-PPA [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/). So far, this gene cluster has only been identified within the Firmicutes phylum.
 
 <div align="center">
 <img src="./assets/indole-3-propionate/fld-gene-cluster.jpeg" width=75%>
