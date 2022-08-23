@@ -62,6 +62,6 @@ This capability is reportedly the result of a shared aromatic amino acid reducti
 <div align="center">
 <img src="./assets/indole-3-propionate/fld-gene-cluster.jpeg" width=75%>
 
-*Gene designations are indicated as follows: *fldL*, acyl-CoA ligase; *fldA*, acyl-CoA transferase; *fldI*, dehydratase activator; *fldB*, phenyllactate dehydratase subunit; *fldC*, phenyllactate dehydratase subunit; *acdA*, acyl-CoA dehydrogenase; *etfB*, electron transport flavoprotein subunit B; *etfA*, electron transport flavoprotein subunit A; *fldH*, phenyllactate dehydrogenase; *ldhA*, lactate dehydrogenase [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/)*.
+<kbd>*Gene designations are indicated as follows: *fldL*, acyl-CoA ligase; *fldA*, acyl-CoA transferase; *fldI*, dehydratase activator; *fldB*, phenyllactate dehydratase subunit; *fldC*, phenyllactate dehydratase subunit; *acdA*, acyl-CoA dehydrogenase; *etfB*, electron transport flavoprotein subunit B; *etfA*, electron transport flavoprotein subunit A; *fldH*, phenyllactate dehydrogenase; *ldhA*, lactate dehydrogenase [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/)*.</kbd>
 </div>
 
