@@ -60,7 +60,7 @@ An additional positive of IPA is that unlike similar indole-derived antioxidants
 This capability is reportedly the result of a shared aromatic amino acid reductive pathway involving the phenyllactate dehydratase gene cluster; disruption of the *fldC* subunit conferred a growth defect (in minimal media with 10 essential amino acids; growth defect recovered with glucose supplementation) and the inability to produce IPA, PPA, or 4-OH-PPA [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/). 
 
 <div align="center">
-<img src="./assets/indole-3-propionate/fld-gene-cluster.jpeg" width=90%>
+<img src="./assets/indole-3-propionate/fld-gene-cluster.jpeg" width=75%>
 
 *Gene designations are indicated as follows: *fldL*, acyl-CoA ligase; *fldA*, acyl-CoA transferase; *fldI*, dehydratase activator; *fldB*, phenyllactate dehydratase subunit; *fldC*, phenyllactate dehydratase subunit; *acdA*, acyl-CoA dehydrogenase; *etfB*, electron transport flavoprotein subunit B; *etfA*, electron transport flavoprotein subunit A; *fldH*, phenyllactate dehydrogenase; *ldhA*, lactate dehydrogenase [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/)*.
 </div>
