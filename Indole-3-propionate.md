@@ -38,7 +38,7 @@ Likewise, IPA has been shown neuroprotective against &beta;-amyloid, and showed 
 <div align="center">
 <img src="./assets/indole-3-propionate/sknsh-beta-amyloid.jpeg" width=75%>
 
-[(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/)
+<kbd>[(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/)</kbd>
 </div>
 
 IPA was also effective in preventing lipid peroxidation induced by either &beta;-amyloid or diethyldithiocarbamate (DDTC; a superoxide dismutase-1 inhibitor); these experiments were carried out using PC12 rat pheochromocytoma cells due to their greater lipid peroxidation consistency.
@@ -46,7 +46,7 @@ IPA was also effective in preventing lipid peroxidation induced by either &beta;
 <div align="center">
 <img src="./assets/indole-3-propionate/alzheimers-lipid-peroxidation.jpeg" width=75%>
 
-[(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/)
+<kbd>[(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/)</kbd>
 </div>
 
 An additional positive of IPA is that unlike similar indole-derived antioxidants including indole-3-acetate and indole-3-pyruvate, it does not form a reactive pro-oxidant intermediate. These other indolic acids, along with ascorbate, trolox (water-soluble analogue of vitamin E), and glutathione increased formation of hydroxyl radicals in the presence of oxidised iron, and subsequently promoted hydroxyl radical adduct formation catalysed by this transitional metal. Melatonin, similar to IPA, did not form a pro-oxidant intermediate [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/).

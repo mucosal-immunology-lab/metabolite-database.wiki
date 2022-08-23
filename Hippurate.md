@@ -31,7 +31,7 @@ It has been estimated that 83-100% of ingested benzoate is excreted as hippurate
 <div align="center">
 <img src="./assets/hippurate/hippurate-formation.jpeg" width=600px>
 
-[Lees HJ *et al.*, 2013](https://pubmed.ncbi.nlm.nih.gov/23342949/)
+<kbd>[Lees HJ *et al.*, 2013](https://pubmed.ncbi.nlm.nih.gov/23342949/)</kbd>
 </div>
 
 ## Biological information
