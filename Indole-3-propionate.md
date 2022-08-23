@@ -9,6 +9,14 @@
 | SMILES | OC(=O)CCC1=CNC2=C1C=CC=C2 |
 | Average molecular weight | 189.2105 |
 
+
+## Table of Contents
+
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Intestinal barrier function](#intestinal-barrier-function)
+    - [Alzheimer's disease](#alzheimers-disease)
+
 ## Overview
 
 Indole-3-propionate (IPA) is a highly beneficial downstream metabolic product of tryptophan, and is produced entirely from the reduction of dietary tryptophan by gut microbiota such as *Clostridium sporogenes* [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/). 
@@ -28,7 +36,7 @@ Alzheimer's disease is associated significant cerebral deposition of a 40-43-ami
 Likewise, IPA has been shown neuroprotective against &beta;-amyloid, and showed full protective activity in SK-N-SH neuroblastoma cells exposed to 10&mu;M &beta;-amyloid [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/).
 
 <div align=center>
-<img src="./assets/indole-3-propionate/sknsh-beta-amyloid.jpeg" height=350px>
+<img src="./assets/indole-3-propionate/sknsh-beta-amyloid.jpeg" max-width=600px>
 
 [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/)
 </div>
@@ -36,9 +44,21 @@ Likewise, IPA has been shown neuroprotective against &beta;-amyloid, and showed 
 IPA was also effective in preventing lipid peroxidation induced by either &beta;-amyloid or diethyldithiocarbamate (DDTC; a superoxide dismutase-1 inhibitor); these experiments were carried out using PC12 rat pheochromocytoma cells due to their greater lipid peroxidation consistency.
 
 <div align=center>
-<img src="./assets/indole-3-propionate/alzheimers-lipid-peroxidation.jpeg" height=350px>
+<img src="./assets/indole-3-propionate/alzheimers-lipid-peroxidation.jpeg" max-width=600px>
 
 [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/)
 </div>
 
 An additional positive of IPA is that unlike similar indole-derived antioxidants including indole-3-acetate and indole-3-pyruvate, it does not form a reactive pro-oxidant intermediate. These other indolic acids, along with ascorbate, trolox (water-soluble analogue of vitamin E), and glutathione increased formation of hydroxyl radicals in the presence of oxidised iron, and subsequently promoted hydroxyl radical adduct formation catalysed by this transitional metal. Melatonin, similar to IPA, did not form a pro-oxidant intermediate [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/).
+
+## Microbial information
+
+### *Clostridia*
+
+*Clostridium sporogenes* and *Clostridium botulinum* have been shown to produce IPA from tryptophan [(Elsden 1976)](https://pubmed.ncbi.nlm.nih.gov/1275638/)[(Wikoff 2009)](https://pubmed.ncbi.nlm.nih.gov/19234110/). These species also possess the capability for metabolism of related propionate derivatives from phenylalanine (phenylpropionate(PPA)) and tyrosine (4-hydroxyphenylpropionate (4-OH-PPA)) [(Elsden 1976)](https://pubmed.ncbi.nlm.nih.gov/1275638/).
+
+This capability is reportedly the result of a shared aromatic amino acid reductive pathway involving the phenyllactate dehydratase gene cluster; disruption of the *fldC* subunit conferred a growth defect (in minimal media with 10 essential amino acids; growth defect recovered with glucose supplementation) and the inability to produce IPA, PPA, or 4-OH-PPA [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/). 
+
+<div align="center">
+<img src="./assets/indole-3-propionate/fld-gene-cluster.jpeg" max-width=600px>
+</div>

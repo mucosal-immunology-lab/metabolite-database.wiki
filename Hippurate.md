@@ -9,6 +9,17 @@
 | SMILES | OC(=O)CNC(=O)C1=CC=CC=C1 |
 | Average molecular weight | 179.1727 |
 
+## Table of Contents
+
+  - [Overview](#overview)
+  - [Biological information](#biological-information)
+    - [Age](#age)
+    - [Diet](#diet)
+      - [Obesity](#obesity)
+    - [Microbiota](#microbiota)
+    - [Gastrointestinal disease](#gastrointestinal-disease)
+    - [Diabetes](#diabetes)
+
 ## Overview
 
 Hippurate (hippuric acid) is an acyl glycine formed by the conjugation of benzoic acid and glycine. Glycine acyltransferase catalyses the transfer of benzoate from benzoyl-CoA to glycine. The resulting hippurate is excreted via urine.
