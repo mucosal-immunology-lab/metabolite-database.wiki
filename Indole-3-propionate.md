@@ -16,6 +16,8 @@
   - [Biological information](#biological-information)
     - [Intestinal barrier function](#intestinal-barrier-function)
     - [Alzheimer's disease](#alzheimers-disease)
+  - [Microbial information](#microbial-information)
+    - [*Clostridia*](#clostridia)
 
 ## Overview
 
