@@ -35,23 +35,19 @@ Alzheimer's disease is associated significant cerebral deposition of a 40-43-ami
 
 Likewise, IPA has been shown neuroprotective against &beta;-amyloid, and showed full protective activity in SK-N-SH neuroblastoma cells exposed to 10&mu;M &beta;-amyloid [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/).
 
-<kbd align="center">
-
-<img src="./assets/indole-3-propionate/sknsh-beta-amyloid.jpeg" width=75% style="padding: 10px">
+<div align="center">
+<img src="./assets/indole-3-propionate/sknsh-beta-amyloid.jpeg" width=75%>
 
 [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/)
-
-</kbd>
+</div>
 
 IPA was also effective in preventing lipid peroxidation induced by either &beta;-amyloid or diethyldithiocarbamate (DDTC; a superoxide dismutase-1 inhibitor); these experiments were carried out using PC12 rat pheochromocytoma cells due to their greater lipid peroxidation consistency.
 
-<kbd align="center">
-
-<img src="./assets/indole-3-propionate/alzheimers-lipid-peroxidation.jpeg" width=75% style="padding: 10px">
+<div align="center">
+<img src="./assets/indole-3-propionate/alzheimers-lipid-peroxidation.jpeg" width=75%>
 
 [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/)
-
-</kbd>
+</div>
 
 An additional positive of IPA is that unlike similar indole-derived antioxidants including indole-3-acetate and indole-3-pyruvate, it does not form a reactive pro-oxidant intermediate. These other indolic acids, along with ascorbate, trolox (water-soluble analogue of vitamin E), and glutathione increased formation of hydroxyl radicals in the presence of oxidised iron, and subsequently promoted hydroxyl radical adduct formation catalysed by this transitional metal. Melatonin, similar to IPA, did not form a pro-oxidant intermediate [(Chyan 1999)](https://pubmed.ncbi.nlm.nih.gov/10419516/).
 
@@ -63,11 +59,9 @@ An additional positive of IPA is that unlike similar indole-derived antioxidants
 
 This capability is reportedly the result of a shared aromatic amino acid reductive pathway involving the phenyllactate dehydratase gene cluster; disruption of the *fldC* subunit conferred a growth defect (in minimal media with 10 essential amino acids; growth defect recovered with glucose supplementation) and the inability to produce IPA, PPA, or 4-OH-PPA [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/). 
 
-<kbd align="center">
+<div align="center">
+<img src="./assets/indole-3-propionate/fld-gene-cluster.jpeg" width=90%>
 
-<img src="./assets/indole-3-propionate/fld-gene-cluster.jpeg" width=90% style="padding: 10px">
-
-Gene designations are indicated as follows: *fldL*, acyl-CoA ligase; *fldA*, acyl-CoA transferase; *fldI*, dehydratase activator; *fldB*, phenyllactate dehydratase subunit; *fldC*, phenyllactate dehydratase subunit; *acdA*, acyl-CoA dehydrogenase; *etfB*, electron transport flavoprotein subunit B; *etfA*, electron transport flavoprotein subunit A; *fldH*, phenyllactate dehydrogenase; *ldhA*, lactate dehydrogenase [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/).
-
-</kbd>
+*Gene designations are indicated as follows: *fldL*, acyl-CoA ligase; *fldA*, acyl-CoA transferase; *fldI*, dehydratase activator; *fldB*, phenyllactate dehydratase subunit; *fldC*, phenyllactate dehydratase subunit; *acdA*, acyl-CoA dehydrogenase; *etfB*, electron transport flavoprotein subunit B; *etfA*, electron transport flavoprotein subunit A; *fldH*, phenyllactate dehydrogenase; *ldhA*, lactate dehydrogenase [(Dodd 2017)](https://pubmed.ncbi.nlm.nih.gov/29168502/)*.
+</div>
 
